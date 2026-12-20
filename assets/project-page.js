@@ -35,21 +35,6 @@ const projects = {
         summary: "공개 저장소와 개인 프로젝트를 소개하는 다국어 정적 웹사이트입니다.",
         points: ["한국어, 영어, 일본어 소개", "저장소별 독립 상세 페이지", "반응형 정적 페이지"]
       },
-      repo: {
-        tag: "Python",
-        summary: "Python 언어 저장소입니다. 현재 확인 가능한 설명만 표시하며, 공개된 목적이나 기능은 추측하지 않습니다.",
-        points: ["언어: Python", "세부 프로젝트 설명은 아직 없음"]
-      },
-      "server-up-ndot-py": {
-        tag: "Python",
-        summary: "저장소는 만들어져 있지만 현재 공개된 파일이 없어 소개할 구현 내용은 없습니다.",
-        points: ["언어 분류: Python", "공개 소스 파일 없음"]
-      },
-      "my-project": {
-        tag: "In progress",
-        summary: "현재 공개된 파일이나 프로젝트 설명이 없는 저장소입니다.",
-        points: ["공개 소스 파일 없음", "프로젝트 설명 없음"]
-      }
     }
   },
   en: {
@@ -88,21 +73,6 @@ const projects = {
         summary: "A multilingual static website introducing public repositories and personal projects.",
         points: ["Korean, English, and Japanese", "Independent detail pages for repositories", "Responsive static pages"]
       },
-      repo: {
-        tag: "Python",
-        summary: "A Python repository. Only verifiable information is shown; its purpose and features are not guessed.",
-        points: ["Language: Python", "No detailed project description available"]
-      },
-      "server-up-ndot-py": {
-        tag: "Python",
-        summary: "The repository exists, but it has no public files to describe yet.",
-        points: ["Language classification: Python", "No public source files"]
-      },
-      "my-project": {
-        tag: "In progress",
-        summary: "This repository has no public files or project description yet.",
-        points: ["No public source files", "No project description"]
-      }
     }
   },
   ja: {
@@ -141,21 +111,6 @@ const projects = {
         summary: "公開リポジトリと個人プロジェクトを紹介する多言語の静的サイトです。",
         points: ["韓国語・英語・日本語", "リポジトリごとの詳細ページ", "レスポンシブな静的ページ"]
       },
-      repo: {
-        tag: "Python",
-        summary: "Pythonリポジトリです。確認できる情報のみ掲載し、目的や機能は推測していません。",
-        points: ["言語: Python", "詳細なプロジェクト説明は未掲載"]
-      },
-      "server-up-ndot-py": {
-        tag: "Python",
-        summary: "リポジトリはありますが、紹介できる公開ファイルはまだありません。",
-        points: ["言語分類: Python", "公開ソースファイルなし"]
-      },
-      "my-project": {
-        tag: "In progress",
-        summary: "公開ファイルやプロジェクト説明がまだないリポジトリです。",
-        points: ["公開ソースファイルなし", "プロジェクト説明なし"]
-      }
     }
   }
 };
